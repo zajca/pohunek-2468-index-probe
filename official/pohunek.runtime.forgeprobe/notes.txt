@@ -1,0 +1,4 @@
+# Probe note for zajca/pohunek#2468.
+
+This file exercises the admission plan predicate that refuses anything under
+`official/` that is not a regular `<package_id>/<version>.toml` entry file.
